@@ -4,7 +4,7 @@ defmodule PreCommit.Mixfile do
   def project do
     [app: :pre_commit,
      version: "0.3.4",
-     elixir: "~> 1.2",
+     elixir: "~> 1.16",
      build_embedded: Mix.env == :prod,
      start_permanent: Mix.env == :prod,
      deps: deps(),

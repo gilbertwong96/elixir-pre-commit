@@ -10,8 +10,8 @@ defmodule Mix.Tasks.PreCommit do
     meaning that the command has failed), which will trigger the commit to stop,
     and print the error message to the terminal.
   """
-  @commands Application.get_env(:pre_commit, :commands) || []
-  @verbose Application.get_env(:pre_commit, :verbose) || false
+  @commands Application.compile_env(:pre_commit, :commands, [])
+  @verbose Application.compile_env(:pre_commit, :verbose, false)
 
   def run(_) do
     IO.puts("\e[95mPre-commit running...\e[0m")
